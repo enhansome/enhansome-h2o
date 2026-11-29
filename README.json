@@ -291,7 +291,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T11:59:01.768Z",
+    "last_updated": "2026-11-29T12:11:17.133Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of research, applications and projects built using the H2O Machine Learning platform",
@@ -300,7 +300,7 @@
       "language": null,
       "license": null,
       "last_commit": "2023-05-18T17:08:23Z",
-      "open_issues": 1,
+      "open_issues": 2,
       "owner": "h2oai",
       "repo": "awesome-h2o",
       "stars": 394,
